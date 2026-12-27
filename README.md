@@ -30,7 +30,7 @@ The pause is **hit stop**. Compare a hit and a miss with the same weapon. If the
 
 - [A–Z](A-Z.md) works directly on GitHub. Use Find to look for a symptom.
 - [PDF](Buzz1e-Dictionary.pdf) has clickable topic indexes on pages 1 and 28.
-- [Editable Excalidraw board](https://raw.githubusercontent.com/buzz1ebee/game-dev-vibecode-dictionary/main/Game-Dev-Vibecode-Dictionary.excalidraw) has 68 frames. Open the downloaded file with Excalidraw.
+- [Editable Excalidraw board in the ZIP](https://github.com/buzz1ebee/game-dev-vibecode-dictionary/archive/refs/heads/main.zip) has 68 frames. Extract the ZIP and open **Game-Dev-Vibecode-Dictionary.excalidraw** in Excalidraw.
 - [CSV](Dictionary.csv) lets you filter by topic, role, workflow or tool in a spreadsheet.
 - [Offline search](https://github.com/buzz1ebee/game-dev-vibecode-dictionary/archive/refs/heads/main.zip) works by extracting the ZIP and opening **index.html** in your browser. Keep the PDF beside it.
 - [Workflows and sources](Sources.md) connects each of the 60 topics to a role, example tools and further reading.
